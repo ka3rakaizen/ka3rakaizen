@@ -43,13 +43,6 @@
     </picture>
   </a>
   &nbsp;&nbsp;
-  <a href="https://t.me/Ka3raKaizen">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/social-telegram-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/social-telegram-light.svg" />
-      <img alt="Telegram" src="./assets/social-telegram-dark.svg" height="38" />
-    </picture>
-  </a>
 </div>
 
 <br />
