@@ -22,7 +22,7 @@
 | :--- | :--- | :--- |
 | [**GiftCore**](https://giftcore.ir/) `↗` | `Full-Stack` | Digital goods, game credits & AI subscription platform engineered for speed and modern UX. |
 | [**Azmoon24**](http://azmoon24.com/) `↗` | `Full-Stack` | Online exam & practice platform focused on simplicity, fast interactions, and continuous assessment. |
-| [**Ka3ra-js-journey**](https://github.com/ardakankasra/Ka3ra-js-journey) `↗` | `Open Source` | Structured 7-day deep dive into JavaScript internals — event loop, prototypes, async flow & ES2025/26. |
+| [**Ka3ra-js-journey**](https://github.com/ka3rakaizen/Ka3ra-js-journey) `↗` | `Open Source` | Structured 7-day deep dive into JavaScript internals — event loop, prototypes, async flow & ES2025/26. |
 
 <br />
 
